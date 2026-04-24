@@ -1,0 +1,50 @@
+{
+  "thermal_mechanical_engineering": {
+    "description": "Engineers who design or evaluate thermal interface materials for silicon, boards, and systems.",
+    "keywords": [
+      "thermal engineer",
+      "thermal design engineer",
+      "mechanical engineer",
+      "mechanical design engineer",
+      "packaging engineer",
+      "silicon packaging",
+      "thermal mechanical engineer",
+      "TIM engineer"
+    ]
+  },
+  "data_center_infrastructure_cooling": {
+    "description": "People responsible for data center cooling architecture and hardware infrastructure.",
+    "keywords": [
+      "data center cooling",
+      "liquid cooling",
+      "thermal architecture",
+      "data center infrastructure engineer",
+      "hardware infrastructure",
+      "cooling engineer",
+      "data center facilities engineering"
+    ]
+  },
+  "procurement_supply_chain": {
+    "description": "Sourcing and procurement for hardware materials and components.",
+    "keywords": [
+      "commodity manager",
+      "sourcing manager",
+      "procurement engineer",
+      "supply chain manager",
+      "materials sourcing",
+      "strategic sourcing"
+    ]
+  },
+  "hardware_engineering_leadership": {
+    "description": "Senior engineering leaders who can champion adoption of new materials.",
+    "keywords": [
+      "director of hardware engineering",
+      "VP of hardware",
+      "VP of infrastructure",
+      "director of thermal",
+      "head of silicon",
+      "head of hardware",
+      "senior director of engineering"
+    ]
+  }
+}

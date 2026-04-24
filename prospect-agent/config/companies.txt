@@ -1,0 +1,15 @@
+Amazon Web Services
+Google
+Microsoft
+Meta
+Oracle
+Apple
+NVIDIA
+CoreWeave
+Lambda Labs
+xAI
+Anthropic
+OpenAI
+Tesla
+Equinix
+Digital Realty

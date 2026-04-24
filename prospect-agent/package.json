@@ -1,0 +1,22 @@
+{
+  "name": "matterx-prospect-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prospect finder + Gmail outreach agent for MatterX thermal interface materials",
+  "type": "commonjs",
+  "engines": { "node": "20.x" },
+  "scripts": {
+    "research": "node src/index.js research",
+    "find-emails": "node src/index.js find-emails",
+    "draft": "node src/index.js draft",
+    "review": "node src/index.js review",
+    "list": "node src/index.js list"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.88.0",
+    "dotenv": "^16.4.5",
+    "googleapis": "^144.0.0",
+    "inquirer": "^9.3.7",
+    "open": "^9.1.0"
+  }
+}
